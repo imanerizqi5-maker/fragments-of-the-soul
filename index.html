@@ -11,6 +11,9 @@
     <style>
         header.photo-header {
             position: relative;
+            display: block;
+            height: auto;
+            min-height: 0;
             padding: 0;
         }
 
@@ -25,51 +28,40 @@
             filter: none;
         }
 
-        header.photo-header.photo-header-text {
+        header.photo-header >.photo-header-text {
             position: absolute;
+            z-index: 1;
             left: clamp(12px, 4vw, 56px);
             right: clamp(12px, 4vw, 56px);
             bottom: clamp(12px, 3vw, 40px);
-            max-width: none;
-            text-align: left;
-        }
-
-        header.photo-header.photo-header-text > h1,
-        header.photo-header.photo-header-text > h2 {
+            width: auto;
             max-width: none;
             margin: 0;
             padding: 0;
             text-align: left;
         }
 
-        header.photo-header.photo-header-text > h1 {
-            font-size: clamp(1.4rem, 3.5vw, 2.75rem);
-            line-height: 1.1;
-            white-space: nowrap;
-        }
-
-        header.photo-header.photo-header-text > h2 {
-            margin-top: 0.35rem;
-            color: #fff1d6;
-            line-height: 1.2;
-            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.65);
+        header.photo-header >.photo-header-text > h1,
+        header.photo-header >.photo-header-text > h2 {
+            width: auto;
+            max-width: none;
+            margin: 0;
+            padding: 0;
+            text-align: left;
             white-space: normal;
         }
 
-        @media (min-width: 1280px) {
-            header.photo-header.photo-header-text > h2 {
-                white-space: nowrap;
-            }
+        header.photo-header >.photo-header-text > h1 {
+            font-size: clamp(1.1rem, 3.5vw, 2.75rem);
+            line-height: 1.1;
         }
 
-        @media (max-width: 600px) {
-            header.photo-header.photo-header-text > h1 {
-                font-size: clamp(1.1rem, 5vw, 1.75rem);
-            }
-
-            header.photo-header.photo-header-text > h2 {
-                font-size: clamp(0.75rem, 2.8vw, 1rem);
-            }
+        header.photo-header >.photo-header-text > h2 {
+            margin-top: 0.35rem;
+            color: #fff1d6;
+            font-size: clamp(0.75rem, 1.65vw, 1.2rem);
+            line-height: 1.2;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.65);
         }
     </style>
 </head>
