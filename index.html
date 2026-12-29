@@ -5,43 +5,73 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Fragments of the Soul</title>
+    <title>Fragment of souls</title>
 
     <link rel="stylesheet" href="styles.css">
+
+    <style>
+        header.photo-header {
+            position: relative;
+            padding: 0;
+        }
+
+        .photo-header > img {
+            display: block;
+            width: 100%;
+            max-width: none;
+            height: auto;
+            margin: 0;
+        }
+
+        .photo-header-text {
+            position: absolute;
+            left: clamp(12px, 4vw, 56px);
+            bottom: clamp(12px, 3vw, 40px);
+            right: 12px;
+            max-width: 36rem;
+            text-align: left;
+        }
+
+        .photo-header-text > h1,
+        .photo-header-text > h2 {
+            margin: 0;
+            padding: 0;
+            text-align: left;
+        }
+
+        .photo-header-text > * + * {
+            margin-top: 0.35rem;
+        }
+
+        @media (max-width: 600px) {
+            .photo-header-text > h1 {
+                font-size: clamp(1.1rem, 5vw, 1.75rem);
+                line-height: 1.1;
+            }
+
+            .photo-header-text > h2 {
+                font-size: clamp(0.75rem, 2.8vw, 1rem);
+                line-height: 1.2;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-<header style="
-    box-sizing: border-box;
-    min-height: clamp(360px, 55vw, 680px);
-    padding: clamp(24px, 5vw, 72px);
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
-    align-items: flex-start;
-    background: linear-gradient(to top, rgba(0, 0, 0,.75), transparent 65%),
-                url('./83964.png') center bottom / cover no-repeat;
-    background-color: #201c1a;
-">
-    <div style="max-width: 36rem; text-align: left;">
-        <h1 style="color: white; margin: 0 0.75rem; font-size: clamp(2rem, 5vw, 4rem);">
-            Fragments of the Soul
-        </h1>
+<header class="photo-header">
+    <img src="./83964.png" alt="">
 
-        <p style="color: white; margin: 0 0.4rem; font-size: 1.2rem;">
-            Beyond every horizon lies a human story.
-        </p>
-
-        <p style="color: white; margin: 0; font-size: 1.1rem;">
-            Beyond every shared story, lies a memory of a transcendent connection.
-        </p>
+    <div class="photo-header-text">
+        <h1>Fragment of souls</h1>
+        <h2>Beyond every horizon lies a human story.</h2>
+        <h2>Beyond every shared story lies a transcendent connection, a memory of love.</h2>
     </div>
 </header>
 
 <section>
     <p>
-        <em>Fragments of the Soul</em> is a journey through the quiet wonder
+        <em>Fragment of souls</em> is a journey through the quiet wonder
         of souls meeting beyond space, time, and culture.
     </p>
 
