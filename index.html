@@ -4,37 +4,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Fragment of souls</title>
 
     <link rel="stylesheet" href="styles.css">
-.photo-header-text {
-    max-width: none;
-}
 
-.photo-header-text > h1 {
-    font-size: clamp(1.4rem, 3.5vw, 2.75rem);
-    line-height: 1.1;
-}
-
-.photo-header-text > h2 {
-    color: #FFF1D6;
-    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.65);
-}
-
-@media (min-width: 900px) {
-    .photo-header-text > h1,
-    .photo-header-text > h2 {
-        white-space: nowrap;
-    }
-}
     <style>
         header.photo-header {
             position: relative;
             padding: 0;
         }
 
-        .photo-header > img {
+        header.photo-header > img {
             display: block;
             width: 100%;
             max-width: none;
@@ -42,35 +22,50 @@
             margin: 0;
         }
 
-        .photo-header-text {
+        header.photo-header.photo-header-text {
             position: absolute;
             left: clamp(12px, 4vw, 56px);
+            right: clamp(12px, 4vw, 56px);
             bottom: clamp(12px, 3vw, 40px);
-            right: 12px;
-            max-width: 36rem;
+            max-width: none;
             text-align: left;
         }
 
-        .photo-header-text > h1,
-        .photo-header-text > h2 {
+        header.photo-header.photo-header-text > h1,
+        header.photo-header.photo-header-text > h2 {
+            max-width: none;
             margin: 0;
             padding: 0;
             text-align: left;
         }
 
-        .photo-header-text > * + * {
+        header.photo-header.photo-header-text > h1 {
+            font-size: clamp(1.4rem, 3.5vw, 2.75rem);
+            line-height: 1.1;
+            white-space: nowrap;
+        }
+
+        header.photo-header.photo-header-text > h2 {
             margin-top: 0.35rem;
+            color: #fff1d6;
+            line-height: 1.2;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.65);
+            white-space: normal;
+        }
+
+        @media (min-width: 1280px) {
+            header.photo-header.photo-header-text > h2 {
+                white-space: nowrap;
+            }
         }
 
         @media (max-width: 600px) {
-            .photo-header-text > h1 {
+            header.photo-header.photo-header-text > h1 {
                 font-size: clamp(1.1rem, 5vw, 1.75rem);
-                line-height: 1.1;
             }
 
-            .photo-header-text > h2 {
+            header.photo-header.photo-header-text > h2 {
                 font-size: clamp(0.75rem, 2.8vw, 1rem);
-                line-height: 1.2;
             }
         }
     </style>
