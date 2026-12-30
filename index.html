@@ -1,23 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fragment of souls</title>
-
-    <link rel="stylesheet" href="styles.css"></head>
-
+    <link rel="stylesheet" href="styles.css">
+</head>
 <body>
+
+<nav class="menu">
+    <a href="#story">Story</a>
+    <a href="pages/encounters.html">Fragments Album</a>
+    <a href="pages/submit-story.html">Share Your Fragment</a>
+</nav>
 
 <header class="hero">
     <h1>Fragment of souls</h1>
-    <p>Beyond every horizon lies a human story.</p>
-    <p>Beyond every shared story lies a transcendent connection, a memory of love.</p>
+    <p>Like smoke from the mountain and cloud from the sky,</p>
+    <p>fragments of souls meet in the same light.</p>
 </header>
 
-<section>
-    <p>
+<section id="story" class="story">
+    <p class="lead">
+        Beyond every horizon lies a human story.
+        Beyond every shared story lies a transcendent connection, a memory of love.
         <em>Fragment of souls</em> is a journey through the quiet wonder
         of souls meeting beyond space, time, and culture.
     </p>
@@ -30,32 +36,31 @@
     </p>
 
     <p>
-        Mountains, cities, deserts, and oceans are only the scenery.
-        The true journey unfolds in the connections that emerge between strangers,
-        in shared moments, mysterious alignment, and lives that briefly intersect.
-    </p>
-
-    <p>
         This space is a collection of those fragments:
         encounters, memories, reflections, and stories carried across continents
         and through time.
     </p>
 </section>
 
-<section>
-    <h2>Fragments</h2>
+<section id="album" class="album">
 
-    <p>
-        Stories, photographs, memories and reflections will gradually
-        find their place here.
-    </p>
+    <div class="grid">
 
-    <p class="page-links">
-        <a href="pages/philosophy.html">Our Philosophy</a>
-        <a href="pages/encounters.html">Encounters</a>
-        <a href="pages/submit-story.html">Share Your Fragment</a>
-    </p>
+        <a class="card" href="pages/encounters.html">
+            <span class="photo sky"></span>
+            <span class="name">Fragments Album</span>
+            <span class="text">Moments that leave a mark.</span>
+        </a>
+
+        <a class="card" href="pages/submit-story.html">
+            <span class="photo mountain"></span>
+            <span class="name">Share Your Fragment</span>
+            <span class="text">Tell us your story.</span>
+        </a>
+    </div>
 </section>
+
+<footer>Fragment of souls</footer>
 
 </body>
 </html>

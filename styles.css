@@ -1,148 +1,92 @@
 /* ===== GENERAL ===== */
-
+html { scroll-behavior: smooth; }
 body {
     margin: 0;
-    padding: 0;
-    background-color: #FAF6F0;
+    background: #FAF6F0;
     color: #5E5348;
     font-family: Georgia, serif;
-    line-height: 1.9;
+    line-height: 1.8;
+    text-align: center;
+}
+a { color: #4F7782; text-decoration: none; }
+a:hover { color: #C06B47; }
+em { color: #C06B47; }
+h1, h2 { color: #C06B47; font-weight: 400; }
+
+/* ===== TOP MENU ===== */
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 36px;
+    padding: 16px 20px;
 }
 
-/* ===== HEADER ===== */
-
+/* ===== PICTURE AND TITLE ===== */
 .hero {
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
     box-sizing: border-box;
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    min-height: 320px;
-    padding: 0 3vw 4vw;
-    text-align: left;
+    height: calc(100vh - 62px);
+    min-height: 480px;
+    padding: 0 3vw 9vh;
     background:
-        linear-gradient(to bottom, rgba(20, 26, 36, 0) 50%, rgba(20, 26, 36, 0.75) 100%),
-        url("volcano.jpg") center top / cover no-repeat;
+        linear-gradient(to bottom, rgba(20, 26, 36, 0) 50%, rgba(20, 26, 36, 0.75)),
+        url("volcano.jpg") center 30% / cover no-repeat;
 }
-
-.hero h1,
-.hero p {
+.hero h1, .hero p {
     margin: 0;
     white-space: nowrap;
-    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.7);
+    text-shadow: 0 1px 5px rgba(0, 0, 0, 0.7);
 }
-
 .hero h1 {
-    /* pastel salmon, echoing the smoke and the sky */
-    width: fit-content;
-    align-self: flex-start;
-    background: linear-gradient(180deg, #FFB7A5, #FFA08A);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-    text-shadow: none;
-    filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.6));
+    color: #E8916C; /* lighter shade of the photo captions */
     font-size: clamp(1.5rem, 4vw, 3rem);
-    font-weight: 400;
-    line-height: 1.2;
-    margin-bottom: 0.3em;
+    line-height: 1.3;
 }
-
-/* One line per phrase: the size follows the screen width */
 .hero p {
     color: #FFE3C2;
-    font-size: min(2.35vw, 1.5rem);
-    line-height: 1.8;
+    font-size: min(2.35vw, 1.25rem);
 }
 
-h1 {
-    font-size: 3rem;
-    color: #C06B47;
-    text-align: center;
-    font-weight: 400;
-}
-
-/* ===== CONTENT ===== */
-
+/* ===== TEXT ===== */
 section {
-    max-width: 850px;
-    margin: 80px auto;
-    padding: 0 30px;
+    max-width: 760px;
+    margin: 64px auto;
+    padding: 0 24px;
 }
+section p { font-size: 1.15rem; line-height: 1.8; }
 
-p {
-    font-size: 1.15rem;
-    margin-bottom: 30px;
-}
-
-/* ===== EMPHASIS ===== */
-
-em {
-    color: #C06B47;
-    font-style: italic;
-}
-
-/* ===== LINKS ===== */
-
-a {
-    color: #4F7782;
-    text-decoration: none;
-    transition: 0.3s;
-}
-
-a:hover {
-    color: #C06B47;
-}
-
-/* ===== FRAGMENTS SECTION ===== */
-
-section:last-of-type {
-    background-color: #F3EADF;
-    border-radius: 20px;
-    padding: 40px;
-}
-
-section:last-of-type h2 {
-    color: #C06B47;
-    text-align: center;
-    margin-bottom: 20px;
-}
-
-/* ===== DIVIDER ===== */
-
-section::before {
-    content: "";
-    display: block;
-    width: 80px;
-    height: 2px;
-    background-color: #D9C5B2;
-    margin-bottom: 40px;
-}
-
-/* ===== PAGE LINKS ===== */
-
-.page-links {
-    display: flex;
-    flex-wrap: wrap;
+/* ===== ALBUM ===== */
+.album { max-width: 1040px; }
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 320px));
     justify-content: center;
-    gap: 12px 32px;
+    gap: 28px;
+    margin-top: 36px;
 }
-
-/* ===== MOBILE ===== */
-
-@media (max-width: 768px) {
-
-    h1 {
-        font-size: 2.2rem;
-    }
-
-    section {
-        margin: 50px auto;
-        padding: 0 20px;
-    }
-
-    p {
-        font-size: 1rem;
-    }
+.card {
+    display: block;
+    padding: 12px 12px 18px;
+    background: #FFFFFF;
+    box-shadow: 0 6px 20px rgba(94, 83, 72, 0.15);
+    color: #5E5348;
+    transition: transform 0.3s;
 }
+.card:hover { transform: translateY(-6px); }
+.photo {
+    display: block;
+    aspect-ratio: 4 / 5;
+    background-image: url("volcano.jpg");
+    background-repeat: no-repeat;
+}
+/* Three close-ups of the same picture, until you add your own */
+.smoke    { background-size: auto 180%; background-position: 49% 16%; }
+.sky      { background-size: auto 250%; background-position: 82% 36%; }
+.mountain { background-size: auto 160%; background-position: 50% 85%; }
+.name { display: block; margin-top: 12px; font-size: 1.25rem; color: #C06B47; }
+.text { display: block; font-size: 0.95rem; }
+
+footer { padding: 32px; background: #F3EADF; color: #C06B47; }
